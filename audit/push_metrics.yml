@@ -18,7 +18,7 @@
       --json {{ json_local | quote }}
       --host {{ inventory_hostname | quote }}
       --section {{ section_name | quote }}
-      --pushgateway {{ pushgateway_url | default('http://localhost:9091') | quote }}
+      --pushgateway {{ pushgateway_url | default('http://44.199.199.207:9091') | quote }}
   delegate_to: localhost
   run_once: true
   changed_when: false

@@ -11,7 +11,7 @@
   gather_facts: false
   vars:
     reports_dir: "{{ playbook_dir }}/../audit/docker_benchmark_reports"
-    pushgateway_url: "http://localhost:9091"
+    pushgateway_url: "http://44.199.199.207:9091"
   tasks:
     - name: Find report JSON files
       ansible.builtin.find:

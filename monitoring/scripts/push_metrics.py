@@ -119,8 +119,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--section", required=True, help="Section name, e.g. section1")
     p.add_argument(
         "--pushgateway",
-        default="http://localhost:9091",
-        help="Pushgateway base URL (default: http://localhost:9091)",
+        default="http://44.199.199.207:9091",
+        help="Pushgateway base URL (default: http://44.199.199.207:9091)",
     )
     p.add_argument(
         "--dry-run",

@@ -1,0 +1,12 @@
+---
+# Centralized monitoring configuration.
+# Pushgateway runs on the EC2 monitoring host below; all audit playbooks
+# import audit/push_metrics.yml which reads this variable.
+#
+# - Use the *public* IP (44.199.199.207) when the Ansible controller is
+#   outside the AWS VPC (e.g. your laptop).
+# - Use the *private* IP (172.31.14.76) when the controller is in the same
+#   VPC — it is faster and does not traverse the internet.
+#
+# Override at runtime with: -e pushgateway_url=http://other-host:9091
+pushgateway_url: "http://44.199.199.207:9091"
